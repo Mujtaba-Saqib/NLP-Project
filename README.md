@@ -1,8 +1,4 @@
-# Repograph Enhanced with Retrieve - Project Report
-
-**National University of Computer & Emerging Sciences**
-**Karachi Campus**
-
+# Repograph Enhanced with Retrieve - Project Proposal
 ---
 
 ## Group Information
